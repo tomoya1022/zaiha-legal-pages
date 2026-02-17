@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZAIHA - 法的情報</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+      line-height: 1.8;
+      color: #333;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .container {
+      max-width: 600px;
+      background: white;
+      border-radius: 16px;
+      padding: 48px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .header h1 {
+      font-size: 36px;
+      font-weight: 700;
+      color: #667eea;
+      margin-bottom: 8px;
+      letter-spacing: 4px;
+    }
+    .header p {
+      font-size: 14px;
+      color: #888;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .link-item {
+      display: block;
+      padding: 20px;
+      background: #f8f9fa;
+      border-radius: 12px;
+      text-decoration: none;
+      color: #333;
+      transition: all 0.3s ease;
+      border: 2px solid transparent;
+    }
+    .link-item:hover {
+      background: #667eea;
+      color: white;
+      border-color: #667eea;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 16px rgba(102, 126, 234, 0.3);
+    }
+    .link-item h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .link-item p {
+      font-size: 13px;
+      opacity: 0.8;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid #eee;
+      font-size: 12px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>ZAIHA</h1>
+      <p>自宅の消耗品在庫管理アプリ</p>
+    </div>
+    
+    <div class="links">
+      <a href="privacy.html" class="link-item">
+        <h2>📋 プライバシーポリシー</h2>
+        <p>個人情報の取り扱いについて</p>
+      </a>
+      
+      <a href="terms.html" class="link-item">
+        <h2>📜 利用規約</h2>
+        <p>アプリの利用条件について</p>
+      </a>
+      
+      <a href="support.html" class="link-item">
+        <h2>💬 サポート</h2>
+        <p>よくある質問とお問い合わせ</p>
+      </a>
+    </div>
+    
+    <div class="footer">
+      © 2026 ZAIHA. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
